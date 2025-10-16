@@ -1,0 +1,33 @@
+[
+  {
+    "id": "burger-classic",
+    "name": "Burger",
+    "desc": "125g Rindfleisch im Sesam-Bun, Rucola, Tomate, Gurke, Zwiebeln, Curryketchup & Burgersauce",
+    "price": 8.5,
+    "category": "Burger",
+    "tags": [],
+    "img": "/images/menu/burger-classic.webp"
+  },
+  {
+    "id": "pizza-margherita",
+    "name": "Steinofenpizza Margherita",
+    "desc": "Tomatensauce & Mozzarella",
+    "price": 9.0,
+    "category": "Steinofenpizza",
+    "tags": [
+      "veg"
+    ],
+    "img": "/images/menu/pizza-margherita.webp"
+  },
+  {
+    "id": "pommes",
+    "name": "Pommes",
+    "desc": "Goldgelb & knusprig",
+    "price": 3.8,
+    "category": "Snacks",
+    "tags": [
+      "veg"
+    ],
+    "img": "/images/menu/pommes.webp"
+  }
+]
